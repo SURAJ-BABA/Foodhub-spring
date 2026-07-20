@@ -50,10 +50,8 @@ public class AppConfig {
                 cfg.setAllowedOrigins(Arrays.asList(
                         "http://localhost:3000",
                         "http://localhost:4200",
-                        "https://foodhub-psi-seven.vercel.app",
-                        "https://foodhub-git-main-surajbais8s-projects.vercel.app",
-                        "https://foodhub-e8gv1spkz-surajbais8s-projects.vercel.app",
-                        "https://foodhub-surajbais8s-projects.vercel.app"
+                        "https://zosh-food.vercel.app",
+                        "https://foodhub-ui.vercel.app"
                 ));
 
                 cfg.setAllowedMethods(Collections.singletonList("*"));
